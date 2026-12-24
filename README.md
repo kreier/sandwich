@@ -1,4 +1,7 @@
 # sandwich
+
+![GitHub License](https://img.shields.io/github/license/kreier/sandwich)
+
 Testcase following the introduction to SwiftUI on WWDC 2020
 
 Instruction video is here: https://developer.apple.com/videos/play/wwdc2020/10119
